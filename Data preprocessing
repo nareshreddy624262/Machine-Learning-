@@ -12,3 +12,19 @@ Data types and schema validation
 Data granularity — what one row represents
 Data sources, data collection, and sampling bias
 Data quality assessment
+
+
+
+
+Duplicate records handling
+---------------------------------------------------------
+
+Order	Concept	Importance
+1	Exact duplicates	- Basic duplicate identification
+2	Primary key and unique constraints	-Understand unique records
+3	Composite keys	-Identify duplicates using multiple columns
+4	Data normalization	Standardize text before matching
+5	Fuzzy matching	Find similar records
+6	Entity resolution	Identify the same entity across datasets
+7	Record linkage	Match records from different sources
+8	Data leakage during train-test split	Prevent misleading evaluation
