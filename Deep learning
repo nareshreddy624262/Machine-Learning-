@@ -1,0 +1,323 @@
+# **Complete PyTorch Learning Roadmap**
+
+Since you have already learned machine learning fundamentals, neural networks, data preprocessing, embeddings, Word2Vec Skip-gram, and RNN concepts, I recommend learning PyTorch from the fundamentals and progressing towards building your own deep learning models.
+
+Your ultimate goal should be to independently develop, train, evaluate, optimize, and deploy deep learning models using PyTorch.
+
+# **PyTorch Learning Path**
+
+Beginner → Deep Learning Engineer
+
+1. **PyTorch Fundamentals**
+
+   Tensors, tensor operations, shapes, devices and indexing.
+2. **Autograd and Computational Graphs**
+
+   Gradient calculation, backward propagation and gradient management.
+3. **Neural Network Fundamentals**
+
+   nn.Module, layers, activation functions and loss functions.
+4. **Training Pipeline**
+
+   Forward pass, backward pass, optimizers, epochs and batches.
+5. **Dataset and DataLoader**
+
+   Custom datasets, batching, shuffling and data pipelines.
+6. **Model Evaluation**
+
+   Validation, testing, metrics, overfitting and regularization.
+7. **Advanced Training Techniques**
+
+   Learning-rate scheduling, checkpoints, GPU training and mixed precision.
+8. **RNN, LSTM and GRU**
+
+   Implement recurrent neural networks using PyTorch.
+9. **NLP and Transformer Models**
+
+   Embedding layers, attention, transformers and pretrained models.
+10. **Model Deployment**
+
+    Saving, loading, inference and production integration.
+
+## **Phase 1: PyTorch Fundamentals**
+
+**Goal:** Understand how PyTorch represents and processes numerical data.
+
+[Demystifying PyTorch Tensors: A Complete Visual Guide for Deep Learning Practitioners | by S.M Zahidul Islam | Dec, 2025 | Medium](https://images.openai.com/static-rsc-4/Ue4iDxfa4Nuhnr9TPVHr8BUej7g0lsqb7v1eHMfL2CyYo4eKNLWIfnFOcVBeCeUmMtqkzo3Tz6YSQtsChWMia3iXy5tGWG1eXIi8bmVKMrPuX63ER2ds5SCdDpqVn3cX9mBb8Omk7m9HzWDtRlPs9EetfyNBEI2tyA_9Ao1BCJM?purpose=inline)
+
+[medium.com](https://medium.com/%40zahidulislam.pubalibank/demystifying-pytorch-tensors-a-complete-visual-guide-for-deep-learning-practitioners-5fe1b49189d4?utm_source=chatgpt.com)
+
+| Chapter              | Topics to learn                                   |
+| -------------------- | ------------------------------------------------- |
+| 1. Introduction      | What is PyTorch? Why use it? PyTorch vs NumPy     |
+| 2. Tensors           | Scalar, vector, matrix, multidimensional tensors  |
+| 3. Tensor creation   | `torch.tensor()`, `zeros()`, `ones()`, `randn()`  |
+| 4. Tensor operations | Addition, multiplication, matrix multiplication   |
+| 5. Tensor indexing   | Slicing, reshaping, selecting and indexing        |
+| 6. Tensor properties | Shape, size, dtype, device                        |
+| 7. NumPy integration | Converting NumPy arrays to tensors and vice versa |
+| 8. GPU operations    | CPU vs GPU, CUDA, moving tensors to GPU           |
+
+**Practical exercise:** Implement mathematical operations using PyTorch tensors.
+
+## **Phase 2: Automatic Differentiation (Autograd)**
+
+**Goal:** Understand how PyTorch calculates gradients automatically.
+
+[Overview of PyTorch Autograd Engine – PyTorch](https://images.openai.com/static-rsc-4/TvwzFD_otLr_3Qm9T1BWnhf7ZHvcyaok-Hh21JTd4mCY0E36fO13k9NfpQsos8Y3gWUUNNVypQIQ4L4su5GClF18A1ITp0Bx0eY51BbWiOTASfzE7djBy0pu4JXt-LC-wmjamVilid-5lo5RNl--LiT8ToV8C1VWte7MdnLuipM?purpose=inline)
+
+[pytorch.org](https://pytorch.org/blog/overview-of-pytorch-autograd-engine/?utm_source=chatgpt.com)
+
+This is one of the most important phases because it connects your mathematical understanding of neural networks with PyTorch implementation.
+
+| Chapter | Topics                             |
+| ------- | ---------------------------------- |
+| 1       | What is automatic differentiation? |
+| 2       | Understanding `requires_grad`      |
+| 3       | Computational graphs               |
+| 4       | Understanding `grad_fn`            |
+| 5       | `backward()`                       |
+| 6       | Accessing gradients using `.grad`  |
+| 7       | Gradient accumulation              |
+| 8       | `torch.no_grad()`                  |
+| 9       | `detach()`                         |
+| 10      | `zero_grad()`                      |
+
+**Practical exercise:** Implement linear regression and calculate gradients using Autograd.
+
+## **Phase 3: Building Neural Networks**
+
+**Goal:** Learn how to construct neural networks using PyTorch.
+
+[A Friendly Guide to Neural Network Architectures | by Ahmed Ibrahim, PhD | Feb, 2026 | Medium](https://images.openai.com/static-rsc-4/pIkbwyFQ5RIVRWi1JaHEeNPugzR1cWd1XtUUxEiLPgKc-LJxGhN5cDx1WPUOs8PfrmwH9DRlX-Z9sM2HTe9txe0DBuH4NiBsp6DL_haAyPTiKVZRfT_y0dWkiFV7Sspni272cH5O_n4f6YcP-Su13oNO7xqaQ35eJPisiSsXUgM?purpose=inline)
+
+[medium.com](https://medium.com/%40ahmedfibrahim/a-friendly-guide-to-neural-network-architectures-563d7059c04d?utm_source=chatgpt.com)
+
+| Chapter | Topics                                             |
+| ------- | -------------------------------------------------- |
+| 1       | Introduction to `torch.nn`                         |
+| 2       | Understanding `nn.Module`                          |
+| 3       | Creating your own neural network class             |
+| 4       | Linear layers using `nn.Linear`                    |
+| 5       | Activation functions: ReLU, Sigmoid, Tanh, Softmax |
+| 6       | Loss functions: MSE, CrossEntropy, BCE             |
+| 7       | Understanding model parameters                     |
+| 8       | Forward propagation                                |
+| 9       | Backpropagation                                    |
+| 10      | Building a complete neural network                 |
+
+**Practical exercise:** Build a neural network for binary and multiclass classification.
+
+## **Phase 4: Complete Model Training Pipeline**
+
+**Goal:** Understand the complete process of training a deep learning model.
+
+This is where you will combine all the concepts you previously learned in neural networks.
+
+| Chapter | Topics                                  |
+| ------- | --------------------------------------- |
+| 1       | What is a training loop?                |
+| 2       | Forward pass                            |
+| 3       | Calculate loss                          |
+| 4       | Backward pass                           |
+| 5       | Optimizers: SGD, Adam, AdamW            |
+| 6       | Learning rate                           |
+| 7       | Epochs and batches                      |
+| 8       | Training and validation loops           |
+| 9       | Monitoring training and validation loss |
+| 10      | Preventing overfitting                  |
+
+**Practical exercise:** Build a complete classification model with training and validation loops without using high-level training frameworks.
+
+## **Phase 5: Dataset and DataLoader**
+
+**Goal:** Learn how to handle real-world datasets efficiently.
+
+| Chapter | Topics                                     |
+| ------- | ------------------------------------------ |
+| 1       | Understanding `Dataset`                    |
+| 2       | Understanding `DataLoader`                 |
+| 3       | Creating custom Dataset classes            |
+| 4       | `__init__()`, `__len__()`, `__getitem__()` |
+| 5       | Batch processing                           |
+| 6       | Shuffling data                             |
+| 7       | `batch_size` and `num_workers`             |
+| 8       | Custom collate functions                   |
+| 9       | Data preprocessing pipelines               |
+
+**Practical exercise:** Load your own article classification dataset using a custom PyTorch Dataset and DataLoader.
+
+## **Phase 6: Model Evaluation and Optimization**
+
+**Goal:** Learn how to evaluate and improve model performance.
+
+| Chapter | Topics                                |
+| ------- | ------------------------------------- |
+| 1       | Training vs validation vs testing     |
+| 2       | Accuracy, Precision, Recall, F1-score |
+| 3       | Confusion matrix                      |
+| 4       | Overfitting and underfitting          |
+| 5       | Dropout                               |
+| 6       | Weight decay                          |
+| 7       | Batch normalization                   |
+| 8       | Learning-rate schedulers              |
+| 9       | Early stopping                        |
+| 10      | Saving and loading checkpoints        |
+
+**Practical exercise:** Train multiple versions of a classification model and compare their performance.
+
+## **Phase 7: Advanced PyTorch**
+
+**Goal:** Understand how to train models efficiently.
+
+| Chapter | Topics                                 |
+| ------- | -------------------------------------- |
+| 1       | CUDA and GPU acceleration              |
+| 2       | Device management                      |
+| 3       | Mixed precision training               |
+| 4       | Gradient clipping                      |
+| 5       | Gradient accumulation                  |
+| 6       | Transfer learning                      |
+| 7       | Model checkpointing                    |
+| 8       | Reproducibility and random seeds       |
+| 9       | Profiling and performance optimization |
+
+## **Phase 8: Deep Learning Architectures with PyTorch**
+
+This phase applies your PyTorch knowledge to different neural network architectures.
+
+[Bidirectional RNN In Depth | by Fraidoon Omarzai | Medium](https://images.openai.com/static-rsc-4/bf-0XoubRbFYXbcQkJMhbsJVCwW433FMdR__bCo7Jg__rj8u4P__vh8sSwZagECjEv8VhAOFo7-YY2jkn93Nc4gxV5W0YQO-sO6XoCOm9v3C-JkmIggXeZT2vzB6_O998EbIRRC1YiJh4I0ua0Ehv5bYSbX6nW0GEoy1bPudW6c?purpose=inline)
+
+**1. RNN**
+
+- RNN architecture
+- Hidden states
+- Sequence processing
+- Text classification
+
+[Stock Price Prediction using Machine Learning with Source Code](https://images.openai.com/static-rsc-4/zfVOfw5NykY6YAo_7P8_CAaex6CtsQgiPJ9Sg8w4M4m_rf36-ALqTFteJqLG1rH4Seorvd1T15r6zFFakD0luEqwydJhAuDLc70ntnzMaQ3G64d1ypN9DV2feVlYkENolR2dqE3XtWxAv8CXmaUFlwgVApPxI-LWKFYOJBTb-us?purpose=inline)
+
+**2. LSTM and GRU**
+
+- LSTM cells
+- Forget, input and output gates
+- GRU architecture
+- Long-sequence processing
+
+[What Is a Convolutional Neural Network? - IABAC](https://images.openai.com/static-rsc-4/RhtxbRXxmtyQX9Nm8rOhhktVh9I4pshd2iYHkNK-_rDvOXBtI85UKyr0c6DGnky4M-hm4Ks98GtcN9TnEOaa_P6-JUxsmnTWe_ODixbBZV2fQwNXBw0E0I_xMynObTTu8f7n86yWDQQB7kYVbzIu-yfkjtKJBzGeHOSCHOtobyI?purpose=inline)
+
+**3. CNN**
+
+- Convolution
+- Pooling
+- Feature maps
+- Image classification
+
+[Simple Explanation of Transformers in NLP | by Renu Khandelwal | TDS Archive | Medium](https://images.openai.com/static-rsc-4/0JBG1pjQQx1u0-XFbXStWWPra-fTsFrudiaLiGP47nVs4tcAAcUZcVhi0uuSZ1s6PoMMRKzBES3zX9EHMN40190v0554wdmxPuGzfHTfehnHQWaASaYGt_RDyQfUeq2Dy-r0Av03He4NGBSGgeqEzDcpJXPgjbZ5XB6T0CLbjto?purpose=inline)
+
+**4. Transformers**
+
+- Embedding layers
+- Positional encoding
+- Self-attention
+- Multi-head attention
+- Transformer encoder and decoder
+
+## **Phase 9: NLP with PyTorch**
+
+This phase is particularly important for your article classification project.
+
+Learn these topics in order:
+
+1. Tokenization and vocabulary creation.
+2. Converting tokens into numerical IDs.
+3. Embedding layers using `nn.Embedding`.
+4. Loading pretrained Word2Vec embeddings.
+5. Training with your own Word2Vec embeddings.
+6. Padding and sequence length management.
+7. Building an RNN text classifier.
+8. Building an LSTM text classifier.
+9. Building a GRU text classifier.
+10. Transformer-based text classification.
+
+**Major project:** Build your WLR article classification system using PyTorch, starting with article titles and later extending it to full article content.
+
+## **Phase 10: Deployment and Production**
+
+- Save models using `state_dict`.
+- Load trained models.
+- Perform inference on unseen articles.
+- Build prediction pipelines.
+- Integrate PyTorch models with FastAPI.
+- Handle batch predictions.
+- Monitor model performance.
+- Manage model versions.
+
+## **Recommended learning projects**
+
+| Level        | Project                          | Skills                  |
+| ------------ | -------------------------------- | ----------------------- |
+| Beginner     | Linear regression                | Tensors, Autograd       |
+| Beginner     | Handwritten digit classification | Neural networks         |
+| Intermediate | Binary classification            | Training pipeline       |
+| Intermediate | Multiclass classification        | Loss functions, metrics |
+| Advanced     | RNN text classification          | Sequence processing     |
+| Advanced     | LSTM article classification      | Long sequences          |
+| Advanced     | Transformer classifier           | Attention, NLP          |
+
+## **Recommended resources**
+
+[Pytorch Logo Png | Pytorch Logo Vector  - freepng](https://images.openai.com/static-rsc-4/7FZzaDAoZJ_Qon2dGPriaPNGwgU0LrvM8-z2lhsXHTvVkHVWOL2g-TgAtahf4f9ffuJm0jS0e9kfrP_v9Oh-m0e0FfM7GStEXj4z48TADwF5I-oEd8zH1KXl2H4nQ3MtGeqbvmRDYGbaAPoKzkOGl8seNCsv0bh0Rh5ex4kmHp8?purpose=inline)
+
+**PyTorch Official Tutorials**
+
+[Official PyTorch learning tutorials](https://docs.pytorch.org/tutorials/?utm_source=chatgpt.com)
+
+Best reference for implementation and concepts.
+
+[#machinelearning #deeplearning #pytorch #python | Daniel Bourke | 23 comments](https://images.openai.com/static-rsc-4/1cD6nHjvTDftQKFeq2XQgKpbbL812s1FlvOVSzyRb3btZgA7FBbC9N_ECihIPg7rGJ8fNWdTifMgyMpe8TSq6o8teORbpCVu6quabuY1wdGuA8Q6euDByV-wxxZyLlD_KgDY8V6WFwoktrHuoQixzyPUtYkA-LXkTHefKELkGec?purpose=inline)
+
+**Learn PyTorch for Deep Learning**
+
+[Learn PyTorch](https://www.learnpytorch.io/?utm_source=chatgpt.com)
+
+Practical, beginner-friendly learning.
+
+[Deep Learning with PyTorch, Second Edition - Luca Antiga, Eli Stevens, Howard Huang, Thomas Viehmann](https://images.openai.com/static-rsc-4/BjMWNKgrW4CxVQlhywxM9-bW8-Ek-_NgEMzP-LooggX594RXhYmsR_LeGB9kbfFBDAKQPC3jXa7vJLOhsqVH9G6ghRAUyVwrA8gyII-7G_3VBaisl7WiJMfvfXgNiZFEVcU8RxLZpiJMlo_pXXxm46BK3aGUX5wbishURmM08KU?purpose=inline)
+
+**Deep Learning with PyTorch**
+
+[Official PyTorch book resource](https://pytorch.org/deep-learning-with-pytorch?utm_source=chatgpt.com)
+
+## **How I recommend you study**
+
+Do not try to learn all PyTorch APIs at once. Follow this learning pattern for every chapter:
+
+1. **Concept:** Understand what the feature is.
+2. **Why:** Understand why PyTorch needs it.
+3. **Internals:** Understand how it works.
+4. **Implementation:** Write code from scratch.
+5. **Experiment:** Change parameters and observe the output.
+6. **Practice:** Complete a small exercise before moving forward.
+
+## **Let's start learning PyTorch**
+
+**Chapter 1 – Introduction to PyTorch**
+
+**Your current Python/PyTorch experience**
+
+Beginner – I have never used PyTorch
+
+Intermediate – I know Python, NumPy and neural networks
+
+Advanced – I have used other deep learning frameworks
+
+**Where do you want to practice?**
+
+Local Python environment (VS Code)
+
+Google Colab
+
+Start Chapter 1
+
+**My recommendation:** Complete Phases 1–7 before starting RNN implementation. You will then understand not just how to write PyTorch code, but also why every part of the training process works.
