@@ -1,0 +1,120 @@
+- Text preprocessing and normalization
+- Tokenization
+- Stemming and Lemmatization
+- Stop-word removal
+- Bag of Words
+- TF-IDF
+- Word embeddings
+- Word2Vec (CBOW and Skip-gram)
+- GloVe
+- FastText
+  
+  Goal: Understand how text is converted into numerical representations.
+  Phase 2: Recurrent Neural Networks
+  Foundation
+- Simple RNN architecture
+- Forward propagation
+- Backpropagation Through Time (BPTT)
+- Vanishing and exploding gradients
+- LSTM architecture
+- Forget, Input and Output gates
+- LSTM forward and backward propagation
+- Bidirectional LSTM
+- Stacked LSTM
+- GRU architecture
+  
+  Goal: Understand how neural networks process sequential information.
+  Phase 3: Attention Mechanisms
+  Next phase
+- Why attention mechanisms were introduced
+- Limitations of RNN and LSTM
+- Encoder-Decoder architecture
+- Attention mechanism
+- Bahdanau Attention (Additive Attention)
+- Luong Attention (Multiplicative Attention)
+- Query, Key and Value
+- Scaled Dot-Product Attention
+- Self-Attention
+- Multi-Head Attention
+- Masked Attention
+  
+  Goal: Understand how models identify important relationships between words.
+  Phase 4: Transformer Architecture
+  Next phase
+- Why Transformers were invented
+- Transformer architecture overview
+- Encoder architecture
+- Decoder architecture
+- Positional Encoding
+- Token Embeddings
+- Multi-Head Self-Attention
+- Feed Forward Neural Network
+- Residual Connections
+- Layer Normalization
+- Complete Transformer forward pass
+- Transformer training process
+  
+  Goal: Understand the complete Transformer architecture mathematically and practically.
+  Phase 5: Pretrained Language Models
+- BERT architecture
+- DistilBERT
+- RoBERTa
+- ALBERT
+- GPT architecture
+- T5 architecture
+- Encoder-only vs Decoder-only vs Encoder-Decoder
+- Masked Language Modeling (MLM)
+- Causal Language Modeling (CLM)
+- Next Token Prediction
+  
+  Goal: Understand how pretrained language models learn language representations.
+  Phase 6: Hugging Face Ecosystem
+- Hugging Face Transformers
+- Tokenizers
+- Datasets
+- Model loading
+- Tokenization using pretrained tokenizers
+- Attention masks
+- Fine-tuning pretrained models
+- TrainingArguments and Trainer
+- Custom training loops using PyTorch
+- Saving and loading models
+  
+  Goal: Implement NLP models using real-world pretrained architectures.
+  Phase 7: Advanced NLP
+- Transfer Learning
+- Fine-tuning vs Feature Extraction
+- Parameter-Efficient Fine-Tuning (PEFT)
+- LoRA and QLoRA
+- Quantization
+- Embedding models
+- Semantic Similarity
+- Sentence Transformers
+- Contrastive Learning
+- Vector Search
+  
+  Goal: Learn how to adapt pretrained models efficiently for specific tasks.
+  Phase 8: Large Language Models
+- LLM architecture
+- Pretraining and fine-tuning
+- Instruction tuning
+- RLHF
+- DPO
+- Prompt engineering
+- Context windows
+- Temperature and sampling
+- Hallucination
+- RAG (Retrieval-Augmented Generation)
+- LLM evaluation
+  
+  Goal: Understand how modern generative AI systems work.
+  Phase 9: Production NLP and Deployment
+- Model optimization
+- Batch inference
+- GPU inference
+- ONNX
+- Model serving with FastAPI
+- Model monitoring
+- Model versioning
+- NLP pipelines
+- Production evaluation
